@@ -52,6 +52,30 @@
 </div>
 <br/>
 
+<!-- Mangalacharan (Shrimad Bhagavata Mahapurana 12.3.51, 1.2.7, 1.5.37) -->
+<div align="center">
+  <p><em><strong>भागवतामृतम्</strong></em></p>
+
+  <p>
+    <strong>कलेर्दोषनिधे राजन् अस्ति ह्येको महान् गुणः ।</strong><br/>
+    <strong>कीर्तनादेव कृष्णस्य मुक्तसङ्गः परं व्रजेत् ॥</strong>
+  </p>
+  <p><em>— Shrimad Bhagavata Mahapurana 12.3.51 —<br/>"O King, although the Age of Kali is an ocean of faults, it possesses one great virtue: simply by chanting the Name of Krishna, one becomes free from all material bondage and attains the Supreme."</em></p>
+
+  <p>
+    <strong>वासुदेवे भगवति भक्तियोगः प्रयोजितः ।</strong><br/>
+    <strong>जनयत्याशु वैराग्यं ज्ञानं च यदहैतुकम् ॥</strong>
+  </p>
+  <p><em>— Shrimad Bhagavata Mahapurana 1.2.7 —<br/>"Devotional service rendered unto the Supreme Lord Vasudeva swiftly awakens detachment and causeless spiritual knowledge."</em></p>
+
+  <p>
+    <strong>नमो भगवते तुभ्यं वासुदेवाय धीमहि ।</strong><br/>
+    <strong>प्रद्युम्नायानिरुद्धाय नमः सङ्कर्षणाय च ॥</strong>
+  </p>
+  <p><em>— Shrimad Bhagavata Mahapurana 1.5.37 —<br/>"We offer our obeisances and meditate upon You, the Supreme Lord Vasudeva, and we bow as well to Your expansions—Pradyumna, Aniruddha, and Sankarshana."</em></p>
+</div>
+<br/>
+
 ---
 
 ## ❖ About Me
