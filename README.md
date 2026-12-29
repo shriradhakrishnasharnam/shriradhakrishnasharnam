@@ -1,6 +1,6 @@
 <!-- Header Banner -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:B45309,50:D97706,100:1E1B4B&height=210&section=header&text=Jai%20Shri%20Radha%20Krishna!&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Bridging%20Eternal%20Spirituality%20and%20Artificial%20Intelligence&descAlignY=62&descSize=18&animation=fadeIn" width="100%" alt="Jai Shri Radha Krishna Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:B45309,50:D97706,100:1E1B4B&height=210&section=header&text=Jai%20Shriradhakrishna!&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Bridging%20Eternal%20Spirituality%20and%20Artificial%20Intelligence&descAlignY=62&descSize=18&animation=fadeIn" width="100%" alt="Jai Shriradhakrishna Banner" />
 </div>
 <div align="center">
   <picture>
@@ -80,7 +80,7 @@
 
 ## ❖ About Me
 
-**Jai Shri Radha Krishna!** I am **B R Shriradhakrishnasharnam** (`@Shriradhakrishnasharnam`), Founder & CEO of **Shriradhakrishnasharnam Informatics** — a non-profit organization dedicated to advancing **Artificial Intelligence** and **Spiritual Knowledge Systems**.
+**Jai Shriradhakrishna!** I am **B R Shriradhakrishnasharnam** (`@Shriradhakrishnasharnam`), Founder & CEO of **Shriradhakrishnasharnam Informatics** — a non-profit organization dedicated to advancing **Artificial Intelligence** and **Spiritual Knowledge Systems**.
 
 I hold a **Ph.D. in Comparative Religion & Philosophy**, where my doctoral research examines the *Shrimad Bhagavatam* creation doctrine alongside modern cosmology.
 
@@ -105,7 +105,7 @@ As a visionary, prolific writer, devotional music artist, and global speaker, I 
 | ◈ **Shriradhakrishnasharnam AI Platform** | ![AI](https://img.shields.io/badge/Artificial_Intelligence-1E1B4B?style=flat-square) | Leveraging intelligent systems to make eternal spiritual wisdom accessible, interactive, and deeply insightful. | [![Explore](https://img.shields.io/badge/Explore-B45309?style=flat-square)](https://linktr.ee/Shriradhakrishnasharnam) |
 | ◈ **Shriradhakrishnasharnam! Knowledge Graph** | ![KG](https://img.shields.io/badge/Knowledge_Systems-0F766E?style=flat-square) | Structuring sacred scriptures, philosophies, and spiritual concepts into a connected, queryable semantic network. | [![Overview](https://img.shields.io/badge/Overview-0F766E?style=flat-square)](https://linktr.ee/Shriradhakrishnasharnam) |
 | ◈ **Shriradhakrishna Naam Jaap Sadhana** | ![Sadhana](https://img.shields.io/badge/Devotional_Practice-B45309?style=flat-square) | A dedicated spiritual initiative supporting disciplined Naam Jaap, devotion, and daily contemplative practice. | [![Live App](https://img.shields.io/badge/Live_App-B45309?style=flat-square)](https://shriradhakrishnasharnam.github.io/Shriradhakrishna-Naam-Jaap-Sadhana/) |
-| ◈ **Srishti Kalachakra** | ![Cosmology](https://img.shields.io/badge/Vedic_Cosmology_%26_Astrophysics-4C1D95?style=flat-square) | Interactive Streamlit cosmology app built with Astropy & Plotly — featuring a redshift calculator, Hubble explorer, live NASA feeds, and a 3D solar system. *(Closed-source)* | [![Live Demo](https://img.shields.io/badge/Live_App-4C1D95?style=flat-square)](SRISHTI_KALACHAKRA) |
+| ◈ **Shriradhakrishna Srishti Kalachakra** | ![Cosmology](https://img.shields.io/badge/Vedic_Cosmology_%26_Astrophysics-4C1D95?style=flat-square) | Interactive Streamlit cosmology app built with Astropy & Plotly — featuring a redshift calculator, Hubble explorer, live NASA feeds, and a 3D solar system. *(Closed-source)* | [![Live Demo](https://img.shields.io/badge/Live_App-4C1D95?style=flat-square)](SRISHTI_KALACHAKRA) |
 | ◈ **Shriradhakrishnasharnam Meditation** | ![Meditation](https://img.shields.io/badge/Mindfulness_%26_Consciousness-D97706?style=flat-square) | Guiding seekers toward inner stillness, clarity, and elevated spiritual awareness through structured meditation. | [![Practice](https://img.shields.io/badge/Practice-D97706?style=flat-square)](https://youtube.com/Shriradhakrishnasharnam) |
 
 ---
@@ -114,10 +114,10 @@ As a visionary, prolific writer, devotional music artist, and global speaker, I 
 
 | Extension | Category | Purpose & Features | Link |
 | :--- | :--- | :--- | :--- |
-| ◈ **Web Privacy Defender** | ![Privacy](https://img.shields.io/badge/Privacy_%26_Security-0F766E?style=flat-square) | Lightweight tool that prevents WebRTC leaks in real time so your true IP address stays hidden, even when using a VPN. | [![Get Add-on](https://img.shields.io/badge/Firefox_Add--on-FF7139?style=flat-square&logo=firefox-browser&logoColor=white)](https://addons.mozilla.org/en-US/firefox/addon/web-privacy-defender/) |
-| ◈ **Background Video Player** | ![Media](https://img.shields.io/badge/Media_%26_Multitasking-1E1B4B?style=flat-square) | Enables uninterrupted background video and audio playback on platforms like YouTube and Vimeo for seamless multitasking on desktop and Android. | [![Get Add-on](https://img.shields.io/badge/Firefox_Add--on-FF7139?style=flat-square&logo=firefox-browser&logoColor=white)](https://addons.mozilla.org/en-US/firefox/addon/background-video-player/) |
-| ◈ **Stream Audio Only** | ![Audio](https://img.shields.io/badge/Bandwidth_Saver-B45309?style=flat-square) | Streams audio exclusively from YouTube without loading video — ideal for listening to music, podcasts, and lectures while conserving data. | [![Get Add-on](https://img.shields.io/badge/Firefox_Add--on-FF7139?style=flat-square&logo=firefox-browser&logoColor=white)](https://addons.mozilla.org/en-US/firefox/addon/stream-audio-only/) |
-| ◈ **Google Search Enhancer** | ![Search](https://img.shields.io/badge/Search_Optimization-4C1D95?style=flat-square) | Optimizes the Google Search experience on Firefox for mobile and tablet users with zero data collection. | [![Get Add-on](https://img.shields.io/badge/Firefox_Add--on-FF7139?style=flat-square&logo=firefox-browser&logoColor=white)](https://addons.mozilla.org/en-US/firefox/addon/google-search-enhancer/) |
+| ◈ **Shriradhakrishna Web Privacy Defender** | ![Privacy](https://img.shields.io/badge/Privacy_%26_Security-0F766E?style=flat-square) | Lightweight tool that prevents WebRTC leaks in real time so your true IP address stays hidden, even when using a VPN. | [![Get Add-on](https://img.shields.io/badge/Firefox_Add--on-FF7139?style=flat-square&logo=firefox-browser&logoColor=white)](https://addons.mozilla.org/en-US/firefox/addon/web-privacy-defender/) |
+| ◈ **Shriradhakrishna Background Video Player** | ![Media](https://img.shields.io/badge/Media_%26_Multitasking-1E1B4B?style=flat-square) | Enables uninterrupted background video and audio playback on platforms like YouTube and Vimeo for seamless multitasking on desktop and Android. | [![Get Add-on](https://img.shields.io/badge/Firefox_Add--on-FF7139?style=flat-square&logo=firefox-browser&logoColor=white)](https://addons.mozilla.org/en-US/firefox/addon/background-video-player/) |
+| ◈ **Shriradhakrishna Stream Audio Only** | ![Audio](https://img.shields.io/badge/Bandwidth_Saver-B45309?style=flat-square) | Streams audio exclusively from YouTube without loading video — ideal for listening to music, podcasts, and lectures while conserving data. | [![Get Add-on](https://img.shields.io/badge/Firefox_Add--on-FF7139?style=flat-square&logo=firefox-browser&logoColor=white)](https://addons.mozilla.org/en-US/firefox/addon/stream-audio-only/) |
+| ◈ **Shriradhakrishna Google Search Enhancer** | ![Search](https://img.shields.io/badge/Search_Optimization-4C1D95?style=flat-square) | Optimizes the Google Search experience on Firefox for mobile and tablet users with zero data collection. | [![Get Add-on](https://img.shields.io/badge/Firefox_Add--on-FF7139?style=flat-square&logo=firefox-browser&logoColor=white)](https://addons.mozilla.org/en-US/firefox/addon/google-search-enhancer/) |
 
 <div align="center">
   <a href="https://addons.mozilla.org/en-US/firefox/user/14712549/" target="_blank">
