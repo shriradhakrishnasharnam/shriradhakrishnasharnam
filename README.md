@@ -80,7 +80,7 @@
 
 ## ❖ About Me
 
-**Jai Shriradhakrishna!** I am **B R Shriradhakrishnasharnam** (`@Shriradhakrishnasharnam`), Founder & CEO of **Shriradhakrishnasharnam Informatics** — a non-profit organization dedicated to advancing **Artificial Intelligence** and **Spiritual Knowledge Systems**.
+**Jai Shriradhakrishna!** I am **B R Shriradhakrishnasharnam** (`@Shriradhakrishnasharnam`), Founder & CEO of **Shriradhakrishnasharnam Informatics** (`@Shriradhakrishnasharnam-Informatics`), — a non-profit organization dedicated to advancing **Artificial Intelligence** and **Spiritual Knowledge Systems**.
 
 I hold a **Ph.D. in Comparative Religion & Philosophy**, where my doctoral research examines the *Shrimad Bhagavatam* creation doctrine alongside modern cosmology.
 
